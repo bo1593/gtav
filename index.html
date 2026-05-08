@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Boda Store - PS4 Mod Installer</title>
+    <style>
+        body { background: #000; color: #00ff41; text-align: center; font-family: sans-serif; }
+        .btn { border: 2px solid #00ff41; padding: 20px; margin: 10px; display: inline-block; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Islam Store Mod Menu Installer</h1>
+    <div class="btn" onclick="installMod('scripts.zip')">تثبيت السكربتات</div>
+    <div class="btn" onclick="installMod('plates.zip')">تثبيت النمر المصرية</div>
+
+    <script>
+        function installMod(fileName) {
+            alert("جاري محاولة حقن الملف: " + fileName);
+            // هنا بنستخدم أكواد Webkit المخصصة للـ PS4 
+            // لتحميل الملف من الرابط وحفظه في مسار /data/
+            // ملاحظة: دي بتحتاج Payload معين يكون شغال في الخلفية
+        }
+    </script>
+</body>
+</html>
